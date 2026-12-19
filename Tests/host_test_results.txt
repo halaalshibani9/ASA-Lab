@@ -1,0 +1,22 @@
+Model gain 0.1993, tau 704 s, lag 64 s, delay 0 s, target 45 C: first target-0.5 C 1167 s; max 45.097 C; last 10 min 45.002..45.002 C
+Model gain 0.2465, tau 941 s, lag 63 s, delay 0 s, target 45 C: first target-0.5 C 991 s; max 45.213 C; last 10 min 45.028..45.032 C
+Model gain 0.2517, tau 970 s, lag 62 s, delay 0 s, target 45 C: first target-0.5 C 984 s; max 45.220 C; last 10 min 45.028..45.032 C
+Model gain 0.2000, tau 180 s, lag 18 s, delay 0 s, target 45 C: first target-0.5 C 706 s; max 45.036 C; last 10 min 45.000..45.000 C
+Model gain 0.2200, tau 240 s, lag 40 s, delay 0 s, target 45 C: first target-0.5 C 658 s; max 45.038 C; last 10 min 44.963..44.971 C
+Model gain 0.3000, tau 150 s, lag 30 s, delay 0 s, target 45 C: first target-0.5 C 455 s; max 45.043 C; last 10 min 44.995..45.035 C
+Model gain 0.1500, tau 300 s, lag 15 s, delay 0 s, target 45 C: first target-0.5 C 1126 s; max 45.034 C; last 10 min 45.021..45.032 C
+Model gain 0.4000, tau 120 s, lag 30 s, delay 0 s, target 45 C: first target-0.5 C 396 s; max 45.165 C; last 10 min 45.000..45.000 C
+Model gain 0.3500, tau 200 s, lag 60 s, delay 0 s, target 45 C: first target-0.5 C 429 s; max 45.163 C; last 10 min 44.960..44.996 C
+Model gain 0.2500, tau 180 s, lag 70 s, delay 0 s, target 45 C: first target-0.5 C 554 s; max 45.037 C; last 10 min 45.000..45.000 C
+Model gain 0.3000, tau 240 s, lag 8 s, delay 0 s, target 45 C: first target-0.5 C 465 s; max 45.104 C; last 10 min 44.997..45.032 C
+Model gain 0.2200, tau 900 s, lag 160 s, delay 0 s, target 45 C: first target-0.5 C 1245 s; max 45.063 C; last 10 min 44.978..44.978 C
+Model gain 0.2200, tau 900 s, lag 220 s, delay 0 s, target 45 C: first target-0.5 C 1247 s; max 44.989 C; last 10 min 44.982..44.982 C
+Model gain 0.2200, tau 900 s, lag 64 s, delay 90 s, target 45 C: first target-0.5 C 1244 s; max 45.138 C; last 10 min 44.982..44.982 C
+Model gain 0.2200, tau 704 s, lag 64 s, delay 0 s, target 25 C: first target-0.5 C 493 s; max 25.172 C; last 10 min 25.028..25.031 C
+Model gain 0.2200, tau 704 s, lag 64 s, delay 0 s, target 30 C: first target-0.5 C 620 s; max 30.161 C; last 10 min 30.021..30.021 C
+Replay at 746 s, T 43.50 C: measured SW4 PWM 210; hypothetical SW5 PWM 78
+Replay at 793 s, T 44.50 C: measured SW4 PWM 194; hypothetical SW5 PWM 37
+Replay at 816 s, T 45.00 C: measured SW4 PWM 179; hypothetical SW5 PWM 12
+Replay at 830 s, T 45.25 C: measured SW4 PWM 0; hypothetical SW5 PWM 0
+Replay at 882 s, T 46.75 C: measured SW4 PWM 0; hypothetical SW5 PWM 0
+PASS: control math, humidity regression, 16 numerical models, 883 measured-input replay records.
